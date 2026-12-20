@@ -3,15 +3,14 @@
 Archived GPLT/CPC board data of ZZULI.
 
 ```
-.
 ├── cpc
+│   ├── index
 │   └── school-contest
-│       └── zzuli
-│           ├── 16th
-│           ├── 17th
-│           ├── 18th
-│           └── freshman
-│               └── 2024
+│       ├── 16th
+│       ├── 17th
+│       ├── 18th
+│       └── freshman-2024
 └── gplt
-    └── 2025
+    ├── 2025
+    └── 2026
 ```

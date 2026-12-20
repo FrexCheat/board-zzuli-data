@@ -1,56 +1,52 @@
 {
     "school-contest": {
-        "zzuli": {
-            "freshman": {
-                "2024": {
-                    "config": {
-                        "contest_name": "郑州轻工业大学 “筑梯杯” 2024 级新生程序设计大赛暨省内高校邀请赛 - 正式赛",
-                        "start_time": 1741500000,
-                        "end_time": 1741510800,
-                        "frozen_time": 1800,
-                        "logo": {
-                            "preset": "ZZULI"
-                        }
-                    },
-                    "board_link": "/school-contest/zzuli/freshman/2024"
+        "16th": {
+            "config": {
+                "contest_name": "郑州轻工业大学第 16 届程序设计竞赛暨省内高校邀请赛 - 正式赛",
+                "start_time": 1712376600000,
+                "end_time": 1712394900000,
+                "frozen_time": 3600,
+                "logo": {
+                    "preset": "ZZULI"
                 }
             },
-            "16th": {
-                "config": {
-                    "contest_name": "郑州轻工业大学第 16 届程序设计竞赛暨省内高校邀请赛 - 正式赛",
-                    "start_time": 1712376600,
-                    "end_time": 1712394900,
-                    "frozen_time": 3600,
-                    "logo": {
-                        "preset": "ZZULI"
-                    }
-                },
-                "board_link": "/school-contest/zzuli/16th"
+            "board_link": "/school-contest/16th"
+        },
+        "freshman-2024": {
+            "config": {
+                "contest_name": "郑州轻工业大学 “筑梯杯” 2024 级新生程序设计大赛暨省内高校邀请赛 - 正式赛",
+                "start_time": 1741500000000,
+                "end_time": 1741510800000,
+                "frozen_time": 1800,
+                "logo": {
+                    "preset": "ZZULI"
+                }
             },
-            "17th": {
-                "config": {
-                    "contest_name": "郑州轻工业大学 “筑梯杯” 第 17 届程序设计竞赛暨省内高校邀请赛 - 正式赛",
-                    "start_time": 1743904800,
-                    "end_time": 1743922800,
-                    "frozen_time": 3600,
-                    "logo": {
-                        "preset": "ZZULI"
-                    }
-                },
-                "board_link": "/school-contest/zzuli/17th"
+            "board_link": "/school-contest/freshman-2024"
+        },
+        "17th": {
+            "config": {
+                "contest_name": "郑州轻工业大学 “筑梯杯” 第 17 届程序设计竞赛暨省内高校邀请赛 - 正式赛",
+                "start_time": 1743904800000,
+                "end_time": 1743922800000,
+                "frozen_time": 3600,
+                "logo": {
+                    "preset": "ZZULI"
+                }
             },
-            "18th": {
-                "config": {
-                    "contest_name": "郑州轻工业大学 “筑梯杯” 第 18 届程序设计竞赛暨省内高校邀请赛 - 正式赛",
-                    "start_time": 1775440800000,
-                    "end_time": 1775458800000,
-                    "frozen_time": 3600,
-                    "logo": {
-                        "preset": "ZZULI"
-                    }
-                },
-                "board_link": "/school-contest/zzuli/18th"
-            }
+            "board_link": "/school-contest/17th"
+        },
+        "18th": {
+            "config": {
+                "contest_name": "郑州轻工业大学 “筑梯杯” 第 18 届程序设计竞赛暨省内高校邀请赛 - 正式赛",
+                "start_time": 1775440800000,
+                "end_time": 1775458800000,
+                "frozen_time": 3600,
+                "logo": {
+                    "preset": "ZZULI"
+                }
+            },
+            "board_link": "/school-contest/18th"
         }
     }
 }
