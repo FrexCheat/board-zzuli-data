@@ -11,6 +11,8 @@ Archived GPLT/CPC board data of ZZULI.
 │       ├── 18th
 │       └── freshman-2024
 └── gplt
+    ├── 2023
+    ├── 2024
     ├── 2025
     └── 2026
 ```
